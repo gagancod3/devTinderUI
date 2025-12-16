@@ -1,0 +1,19 @@
+Vite (French word for "quick") is a build tool 
+It aims to provide a faster and leaner development experience for modern web projects. 
+
+It consists of two major parts:
+
+>   A dev server that provides rich feature enhancements over native ES modules, 
+    for example extremely fast Hot Module Replacement (HMR).
+
+>   A build command that bundles your code with Rollup, 
+    pre-configured to output highly optimized static assets for production.
+
+
+To kick-start your React project with Vite:
+
+# npm 7+, extra double-dash is needed:
+
+npm create vite@latest my-react-app -- --template react
+
+
